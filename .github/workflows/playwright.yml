@@ -23,7 +23,7 @@ jobs:
       # Node for the app + tests.
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
           cache: npm
 
       # Java is required by the Allure CLI that generates the HTML report.
