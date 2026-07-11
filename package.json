@@ -4,7 +4,11 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "start": "tsx api/server.ts"
+    "start": "tsx api/server.ts",
+    "test": "playwright test",
+    "allure:generate": "allure generate allure-results --clean -o allure-report",
+    "allure:open": "allure open allure-report",
+    "allure:serve": "allure serve allure-results"
   },
   "repository": {
     "type": "git",
@@ -21,6 +25,8 @@
   "devDependencies": {
     "@playwright/test": "^1.61.1",
     "@types/node": "^25.4.0",
+    "allure-commandline": "^2.43.0",
+    "allure-playwright": "^3.10.2",
     "tsx": "^4.21.0",
     "typescript": "^5.9.3"
   },
